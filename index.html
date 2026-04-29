@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="index.css">
+        <title>Unit Convertor</title>
+    </head>
+    <body>
+        <div id="main-container">
+            <h1 id="main-title">Metric/Imperial Unit Conversion</h1>
+            <input id="main-input" type="number" placeholder="Enter X">
+            <button id="convert-button">Convert</button>
+        </div>
+        <div id="units-container">
+            <div class="unit-div" id="length-unit">
+                <h1 class="unit-title">Length (Meter/Feet)</h1>
+                <h2 class="unit-description" id="length-description">X meters = ? feet | X feet = ? meters</h2>
+            </div>
+            <div class="unit-div">
+                <h1 class="unit-title">Volume (Liters/Gallons)</h1>
+                <h2 class="unit-description" id="volume-description">X liters = ? gallons | X gallons = ? liters</h2>
+            </div>
+            <div class="unit-div">
+                <h1 class="unit-title">Mass (Kilograms/Pounds)</h1>
+                <h2 class="unit-description" id="mass-description">X kilos = ? pounds | X pounds = ? kilos</h2>
+            </div>
+            <script src="index.js"></script>
+    </body>
+</html>

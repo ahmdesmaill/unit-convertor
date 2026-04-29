@@ -1,0 +1,89 @@
+/* Removing the spin button from input elements */
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+body {
+    margin: 0;
+    background-color: #F4F4F4;
+    height: 729px;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    text-align: center;
+}
+
+#main-container {
+    height: 275px; /* 285px - padding-top */
+    background-color: #6943FF;
+    padding-top: 10px;
+}
+
+#main-title {
+    color: white;
+    font-weight: 700;
+    font-size: 28px;
+}
+
+#main-input {
+    margin: 30px auto 26px;
+    display: block;
+    background-color: transparent;
+    border: 2px solid #B295FF;
+    border-radius: 5px;
+    width: 117px;
+    height: 83px;
+    font-weight: 700;
+    font-size: 31px;
+    color: white;
+    text-align: center;
+    
+}
+#main-input::placeholder {
+    color: rgba(255, 255, 255, 0.729);
+}
+
+#convert-button {
+    display: block;
+    margin: 0 auto;
+    width: 117px;
+    height: 42px;
+    border-radius: 5px;
+    border: none;
+    background-color: white;
+    color: black;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+#length-unit {
+    margin-top: 36px;
+}
+
+.unit-div {
+    width: 500px;
+    height: 90px;
+    background-color: white;
+    margin: 23px auto 0;
+    padding-top: 16px;
+}
+
+.unit-title {
+    font-weight: 500;
+    color: #5A537B;
+    font-size: 20px;
+}
+
+.unit-description {
+    font-size: 14px;
+    font-weight: normal;
+    color: #353535;
+}
