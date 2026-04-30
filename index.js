@@ -5,7 +5,7 @@ const descriptions = {
     volume: document.getElementById("volume-description"),
     mass: document.getElementById("mass-description"),
 }
-const decimalPointsCount = 4
+const decimalPointsCount = 3
 
 function meterToFeet(meter) {
     return (meter * 3.281).toFixed(decimalPointsCount)
